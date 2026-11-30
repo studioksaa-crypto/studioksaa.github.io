@@ -1,0 +1,549 @@
+{
+  "studio": {
+    "name": "Studio KSAA",
+    "statement": "Arquitectura que nace del lugar. Trabajamos desde el paisaje, la luz y la materia, con especial atención a los territorios del sur de Chile y a las maderas nativas.",
+    "about": [
+      "Studio KSAA es una oficina de arquitectura fundada en Santiago por Andrés Sanfuentes y Tomás Keymer. Desarrollamos proyectos de vivienda, equipamiento y paisaje a distintas escalas, desde refugios mínimos hasta edificios públicos y concursos.",
+      "Entendemos cada proyecto como una respuesta precisa a su lugar: la topografía, el clima, la vegetación y los saberes constructivos locales definen la forma antes que cualquier imagen previa. Buscamos una arquitectura sobria, construida con materiales nobles, donde el límite entre interior y paisaje se vuelve difuso."
+    ],
+    "partners": [
+      {
+        "name": "Andrés Sanfuentes Urzúa",
+        "bio": "Arquitecto y Magíster en Arquitectura, Pontificia Universidad Católica de Chile (2021). Trabajó en Max Núñez Arquitectos (2022–2025), desarrollando viviendas, hoteles, edificios públicos y espacios colectivos."
+      },
+      {
+        "name": "Tomás Keymer Ovalle",
+        "bio": "Arquitecto y Magíster en Arquitectura, Pontificia Universidad Católica de Chile (2021). Trabajó en Mathias Klotz Arquitectos (2022–2025) en proyectos de vivienda, hotelería y edificios públicos. Ayudante de Taller 1 en la Pontificia Universidad Católica de Chile."
+      }
+    ],
+    "contact": {
+      "email": "studioksaa@gmail.com",
+      "phones": [
+        "+56 9 6727 5050",
+        "+56 9 7969 8916"
+      ],
+      "instagram": "studioksaa_"
+    },
+    "hero": {
+      "project": "casa-duhatao",
+      "image": "02.jpg"
+    },
+    "portrait": {
+      "project": "estudio",
+      "image": "02.jpg"
+    }
+  },
+  "order": [
+    "casa-duhatao",
+    "casa-marita",
+    "parque-cenizas",
+    "casa-margarita",
+    "casa-teupa",
+    "casa-il",
+    "quincho-polo-sur",
+    "hall-estudiantil-fadeu",
+    "casa-el-boldo",
+    "casa-san-pedro",
+    "mitate-no-sumai",
+    "la-erosion-como-forma"
+  ],
+  "selections": {
+    "chiloe": [
+      "casa-duhatao",
+      "casa-margarita",
+      "casa-teupa",
+      "casa-san-pedro"
+    ],
+    "vivienda": [
+      "casa-duhatao",
+      "casa-marita",
+      "casa-margarita",
+      "casa-teupa",
+      "casa-il",
+      "casa-el-boldo",
+      "casa-san-pedro"
+    ],
+    "concursos": [
+      "parque-cenizas",
+      "hall-estudiantil-fadeu",
+      "mitate-no-sumai",
+      "la-erosion-como-forma"
+    ]
+  },
+  "projects": {
+    "casa-duhatao": {
+      "title": "Casa Duhatao",
+      "location": "Duhatao, Chiloé, Chile",
+      "year": "2026",
+      "area": "",
+      "type": "Vivienda",
+      "status": "Anteproyecto",
+      "text": [
+        "Casa Duhatao se ubica en un claro de bosque nativo en Duhatao, en la costa de Chiloé, dentro de un terreno de once hectáreas. La vivienda se emplaza en el borde del claro y preserva su centro como un espacio libre: la arquitectura contiene y protege ese vacío, y lo transforma en un patio de uso cotidiano construido en conjunto con el bosque.",
+        "El programa se organiza en tres alas en torno al patio —estar, comedor y cocina; quincho y salita; cuatro dormitorios— bajo un gran techo de madera que se prolonga en galerías abiertas y enmarca la vista al mar.",
+        "Por las dificultades de acceso al lugar, la casa se diseña como un sistema de piezas livianas y transportables que se ensamblan en obra. La construcción se entiende como un proceso de montaje que minimiza la intervención sobre el terreno."
+      ],
+      "strategies": [
+        {
+          "title": "Habitar el claro",
+          "points": [
+            "La casa se emplaza en el borde del claro, preservando su centro como espacio libre.",
+            "La arquitectura contiene y protege el vacío, transformándolo en un patio de uso cotidiano.",
+            "El bosque y la vivienda construyen conjuntamente un espacio resguardado."
+          ]
+        },
+        {
+          "title": "Construcción por ensamblaje",
+          "points": [
+            "La casa se diseña como un sistema de piezas transportables livianas.",
+            "Los componentes se llevan al sitio y se ensamblan en obra, respondiendo a las dificultades de acceso.",
+            "La construcción se entiende como un proceso de montaje, minimizando la intervención en el lugar."
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "01.jpg",
+          "caption": "Entrada principal"
+        },
+        {
+          "src": "02.jpg",
+          "caption": "Patio interior"
+        },
+        {
+          "src": "06.jpg",
+          "caption": "Living con vista al mar"
+        },
+        {
+          "src": "04.jpg",
+          "caption": "Terraza"
+        },
+        {
+          "src": "08.jpg",
+          "caption": "Pieza principal"
+        },
+        {
+          "src": "11.jpg",
+          "caption": "Exterior"
+        },
+        {
+          "src": "12.jpg",
+          "caption": "Entrada chiflonera"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "13.jpg",
+          "caption": "Habitar el claro"
+        },
+        {
+          "src": "14.jpg",
+          "caption": "Planta"
+        },
+        {
+          "src": "15.jpg",
+          "caption": "Corte"
+        }
+      ]
+    },
+    "casa-marita": {
+      "title": "Casa Marita",
+      "location": "Santo Domingo, Región de Valparaíso, Chile",
+      "year": "2025",
+      "area": "180 m²",
+      "type": "Vivienda",
+      "status": "Proyecto",
+      "text": [
+        "Ubicada frente a la costa de Santo Domingo, Casa Marita se proyecta como un refugio de descanso para su propietario y su familia. La vivienda se organiza en dos niveles: un zócalo en hormigón y acero, y un segundo piso de madera laminada que contiene el programa principal.",
+        "Este nivel superior puede funcionar de manera autónoma, pensado para ser habitado en soledad, mientras que el nivel inferior —con tres dormitorios adicionales— se reserva para la visita de los hijos. Con una vista privilegiada hacia la playa, la casa diluye el límite entre interior y exterior: los ventanales se retraen completamente en los muros, haciendo desaparecer la frontera con el paisaje."
+      ],
+      "images": [
+        {
+          "src": "01.jpg"
+        },
+        {
+          "src": "02.jpg"
+        },
+        {
+          "src": "03.jpg"
+        },
+        {
+          "src": "04.jpg"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "05.jpg",
+          "caption": "Planta"
+        },
+        {
+          "src": "06.jpg",
+          "caption": "Corte"
+        }
+      ]
+    },
+    "parque-cenizas": {
+      "title": "Parque Cenizas",
+      "location": "Piedra Roja, Colina, Región Metropolitana, Chile",
+      "year": "2026",
+      "area": "",
+      "type": "Crematorio y parque memorial",
+      "status": "Concurso",
+      "credits": "Con Iván Vial Arquitectos Asociados y Francisco de Borja Valdés",
+      "text": [
+        "El proyecto se emplaza en las primeras faldas de la precordillera, en un terreno abrupto que marca el límite oriente de la cuenca de Santiago. El parque se concibe como un mirador al valle, dispuesto para el rito de despedida, el encuentro y el recuerdo, sin imponer un carácter religioso determinado.",
+        "Una estructura de vigas de hormigón recorre 68,5 metros y cubre por igual lo cerrado, lo semicubierto y lo vacío. Bajo ella, los recintos quedan exentos y se recorren a su alrededor; la luz entra filtrada por elementos de madera y el agua acompaña el recorrido en canaletas, estanques y piletas.",
+        "La ceremonia culmina con el descenso del féretro hacia la tierra, que lo conduce por un nivel técnico enterrado hasta los hornos, sin que la operación aparezca ante el público. Las cenizas vuelven a las familias para recorrer un parque de columbarios fundido con el edificio y con la vegetación de la precordillera."
+      ],
+      "strategies": [
+        {
+          "title": "El lugar",
+          "points": [
+            "El edificio se apoya en la pendiente: hacia el oriente el cerro lo cubre, hacia el poniente se abre sobre el valle."
+          ]
+        },
+        {
+          "title": "El sistema",
+          "points": [
+            "Una cubierta de vigas de hormigón aporta estructura, sombra, luz filtrada y unidad formal."
+          ]
+        },
+        {
+          "title": "Los espacios",
+          "points": [
+            "Recintos exentos bajo la cubierta, sin un recorrido obligado y con accesibilidad universal mediante rampas."
+          ]
+        },
+        {
+          "title": "El funcionamiento",
+          "points": [
+            "Un piso técnico enterrado traslada el féretro hasta los hornos, fuera de la vista del público."
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "01.jpg"
+        },
+        {
+          "src": "03.jpg"
+        },
+        {
+          "src": "04.jpg"
+        },
+        {
+          "src": "06.jpg"
+        },
+        {
+          "src": "08.jpg"
+        },
+        {
+          "src": "11.jpg"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "12.jpg",
+          "caption": "Planta de emplazamiento"
+        },
+        {
+          "src": "13.jpg",
+          "caption": "Corte transversal"
+        }
+      ]
+    },
+    "casa-margarita": {
+      "title": "Casa Margarita",
+      "location": "Isla Coldita, Archipiélago de Chiloé, Chile",
+      "year": "2023",
+      "area": "120 m²",
+      "type": "Vivienda",
+      "status": "Construida",
+      "text": [
+        "Casa Margarita se ubica en la Isla Coldita, frente a la boca de una pequeña bahía, en un lugar con carácter de balneario rural. El encargo consistía en proyectar una casa que se integrara al paisaje con sencillez y respeto por el entorno natural, proponiendo un volumen que acompaña la geografía sin imponerse a ella.",
+        "El programa contempla un gran espacio integrado de estar, comedor y cocina, pensado como corazón social de la casa, y una habitación principal en suite. Toda la construcción se resuelve con maderas nativas del lugar —mañío colorado, ciprés de las Guaitecas y revestimientos en tejuelas de alerce y canelo—, respetando los saberes y recursos locales y consolidando una imagen profundamente arraigada al territorio chilote."
+      ],
+      "images": [
+        {
+          "src": "01.jpg"
+        },
+        {
+          "src": "02.jpg"
+        },
+        {
+          "src": "03.jpg"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "04.jpg",
+          "caption": "Planta"
+        }
+      ]
+    },
+    "casa-teupa": {
+      "title": "Casa Teupa",
+      "location": "Teupa, Chiloé, Chile",
+      "year": "2026",
+      "area": "10 ha (terreno)",
+      "type": "Plan maestro y vivienda",
+      "status": "Anteproyecto",
+      "text": [
+        "El encargo es un plan maestro para un terreno de cerca de diez hectáreas en Teupa, Chiloé, compartido por tres familias. El proyecto da forma a esa vida en común: amplía y renueva la casa principal, reinterpreta una cabaña existente y suma un quincho como lugar de encuentro para todas las casas.",
+        "La casa principal crece hacia el paisaje con un volumen de madera a la vista que abre el estar y el comedor hacia el mar. La cabaña formaliza una construcción precaria usada como alojamiento, respetando su estructura y su forma. El quincho se plantea como un gran techo liviano sobre la pradera.",
+        "A escala de paisaje, la pradera degradada por la ganadería se reforesta como un archipiélago de islas de bosque nativo chilote, cada una con un carácter propio, que con los años crecerán y se densificarán hasta volverse bosque."
+      ],
+      "images": [
+        {
+          "src": "03.jpg"
+        },
+        {
+          "src": "06.jpg"
+        },
+        {
+          "src": "04.jpg"
+        },
+        {
+          "src": "10.jpg"
+        },
+        {
+          "src": "14.jpg"
+        },
+        {
+          "src": "16.jpg"
+        },
+        {
+          "src": "18.jpg"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "19.jpg",
+          "caption": "Plan maestro"
+        },
+        {
+          "src": "20.jpg",
+          "caption": "Corte casa principal"
+        }
+      ]
+    },
+    "casa-il": {
+      "title": "Casa I / L",
+      "location": "Puertecillo, Región de O’Higgins, Chile",
+      "year": "2025",
+      "area": "380 m²",
+      "type": "Vivienda",
+      "status": "Proyecto",
+      "text": [
+        "El encargo consistía en adaptar un terreno con fuerte pendiente para construir una vivienda familiar, generando un sistema de terrazas donde se posa el volumen de la casa, cubierta por un gran techo de madera que unifica todo el conjunto.",
+        "El primer piso se configura como una gran terraza escalonada que se adapta al relieve y alberga los dormitorios de los hijos, una salita y baños: una base contenida y cercana al suelo. El segundo piso, más abierto y elevado, reúne la habitación principal con el estar, comedor y cocina. El techo, pensado como un gran manto, se quiebra y se levanta en su cara norte para dar lugar a un altillo con una oficina abierta al paisaje."
+      ],
+      "images": [
+        {
+          "src": "01.jpg"
+        },
+        {
+          "src": "02.jpg"
+        },
+        {
+          "src": "03.jpg"
+        },
+        {
+          "src": "05.jpg"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "06.jpg",
+          "caption": "Corte"
+        }
+      ]
+    },
+    "quincho-polo-sur": {
+      "title": "Quincho Polo Sur",
+      "location": "Townhouses Lo Recabarren, Vitacura, Chile",
+      "year": "2024",
+      "area": "60 m² interior · 140 m² exterior",
+      "type": "Quincho y paisaje",
+      "status": "Construido",
+      "text": [
+        "Al fondo del patio, en el nivel de suelo de la casa, se proyecta un quincho que cierra el conjunto y organiza una piscina central, buscando construir un paisaje a partir de materiales nobles de Chile. En el exterior se utiliza roca de basalto como pavimento, que se prolonga hacia el interior y da continuidad material al espacio.",
+        "En su interior, tres grandes rocas de piedra amarilla de Chacabuco se disponen en el corazón del quincho, esculpidas para integrar una parrilla de acero. El conjunto se completa con un cielo de vigas de lenga, madera endémica de Chile, que aporta calidez y refuerza la identidad del proyecto."
+      ],
+      "images": [
+        {
+          "src": "01.jpg"
+        },
+        {
+          "src": "02.jpg"
+        },
+        {
+          "src": "03.jpg"
+        },
+        {
+          "src": "04.jpg"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "06.jpg",
+          "caption": "Planta"
+        },
+        {
+          "src": "07.jpg",
+          "caption": "Corte"
+        }
+      ]
+    },
+    "hall-estudiantil-fadeu": {
+      "title": "Hall Estudiantil FADEU",
+      "location": "Campus Lo Contador UC, Providencia, Chile",
+      "year": "2026",
+      "area": "",
+      "type": "Equipamiento universitario",
+      "status": "Concurso",
+      "text": [
+        "Propuesta para el concurso del nuevo hall estudiantil de la Facultad de Arquitectura, Diseño y Estudios Urbanos UC, en el Campus Lo Contador. El proyecto se construye desde cuatro decisiones: recuperar los suelos de cultivo, instalar los talleres en el centro, cobijar los actos públicos en un cofre enterrado y celebrar tres materiales: hormigón, madera y acero.",
+        "Bajo el nivel del jardín, una gran estructura de madera aloja el auditorio, el gimnasio y los espacios de reunión, abiertos a patios hundidos. Sobre ella, el suelo se devuelve al campus como un jardín de árboles y praderas drenantes, donde la vida del hall se extiende al exterior."
+      ],
+      "images": [
+        {
+          "src": "01.jpg"
+        },
+        {
+          "src": "02.jpg"
+        },
+        {
+          "src": "03.jpg"
+        },
+        {
+          "src": "06.jpg"
+        },
+        {
+          "src": "07.jpg"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "08.jpg",
+          "caption": "Planta de cubierta"
+        },
+        {
+          "src": "09.jpg",
+          "caption": "Corte longitudinal"
+        }
+      ]
+    },
+    "casa-el-boldo": {
+      "title": "Casa El Boldo",
+      "location": "Zapallar, Región de Valparaíso, Chile",
+      "year": "2026",
+      "area": "180 m²",
+      "type": "Vivienda",
+      "status": "Proyecto",
+      "text": [
+        "Casa El Boldo es una vivienda para una artista en la quebrada de El Boldo, en Zapallar. El proyecto sigue la cota natural del terreno y busca enmarcar las vistas para habitarlas, no solo contemplarlas.",
+        "El acceso se organiza a través de una gran terraza superior que actúa como cubierta de la vivienda: extiende la cota del cerro hacia el techo y diluye el límite entre arquitectura y geografía. Bajo ella, un volumen continuo reúne cocina, living y comedor, y se vincula mediante una terraza intermedia con el dormitorio principal."
+      ],
+      "images": [
+        {
+          "src": "01.jpg"
+        },
+        {
+          "src": "02.jpg"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "03.jpg",
+          "caption": "Planta"
+        }
+      ]
+    },
+    "casa-san-pedro": {
+      "title": "Casa San Pedro",
+      "location": "San Pedro, Chiloé, Chile",
+      "year": "2026",
+      "area": "82 m²",
+      "type": "Vivienda",
+      "status": "En desarrollo",
+      "text": [
+        "Casa San Pedro es una vivienda mínima, una cabaña pensada para arriendo. Una escalera central divide la casa en dos partes iguales y ordena los espacios: en el segundo nivel, dos dormitorios en suite; en el primero, cocina, comedor y living en un espacio continuo que se abre por completo hacia la terraza mediante grandes ventanales correderos.",
+        "El proyecto se plantea como un modelo replicable, capaz de repetirse en distintos contextos, y se desarrolla en conjunto con una constructora de Chiloé."
+      ],
+      "images": [
+        {
+          "src": "01.jpg"
+        },
+        {
+          "src": "02.jpg"
+        },
+        {
+          "src": "04.jpg"
+        },
+        {
+          "src": "05.jpg"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "06.jpg",
+          "caption": "Plantas"
+        }
+      ]
+    },
+    "mitate-no-sumai": {
+      "title": "Mitate no Sumai",
+      "location": "Yakushima, Japón",
+      "year": "2026",
+      "area": "300 m²",
+      "type": "Vivienda",
+      "status": "Concurso",
+      "text": [
+        "El proyecto se ubica en un claro del bosque en Yakushima y usa el agua como elemento central que organiza el espacio y la experiencia. La casa se compone de tres volúmenes en torno a un patio, donde una colina artificial —inspirada en el concepto de mitate— representa el paisaje montañoso y alberga un spa y un mirador.",
+        "El principio de shakkei se incorpora a través del agua, que fluye, refleja el entorno y conecta los espacios. El engawa y la elevación de la casa construyen la transición hacia la naturaleza, y una cubierta curva recoge la lluvia y filtra la luz."
+      ],
+      "images": [
+        {
+          "src": "01.jpg"
+        },
+        {
+          "src": "02.jpg"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "03.jpg",
+          "caption": "Plantas"
+        }
+      ]
+    },
+    "la-erosion-como-forma": {
+      "title": "La erosión como forma",
+      "location": "Yakushima, Japón",
+      "year": "2026",
+      "area": "300 m²",
+      "type": "Vivienda",
+      "status": "Concurso",
+      "lead": "La casa no moldea el paisaje; es moldeada por él.",
+      "text": [
+        "El proyecto surge de un paisaje modelado por el agua que desciende desde la montaña entre la roca y el bosque. La casa se concibe como una estructura porosa que el agua atraviesa, rodea y recorre por debajo, haciendo de ese movimiento un elemento formativo del espacio.",
+        "Su geometría curva y su cubierta continua replican la lógica de la erosión, evocando una sucesión de pozas formadas por la lluvia. Canales, piletas y superficies reflectantes se extienden del paisaje hacia la casa: el edificio deja de ser un objeto depositado en la naturaleza para volverse una interrupción que permite que los flujos naturales sigan su curso."
+      ],
+      "images": [
+        {
+          "src": "01.jpg"
+        },
+        {
+          "src": "02.jpg"
+        }
+      ],
+      "drawings": [
+        {
+          "src": "03.jpg",
+          "caption": "Planta de emplazamiento"
+        }
+      ]
+    }
+  }
+}
