@@ -35,17 +35,17 @@
   },
   "order": [
     "quincho-polo-sur",
-    "casa-margarita",
-    "casa-duhatao",
     "casa-marita",
+    "casa-duhatao",
     "casa-teupa",
     "casa-il",
-    "casa-el-boldo",
-    "casa-san-pedro",
+    "casa-margarita",
     "parque-cenizas",
     "hall-estudiantil-fadeu",
     "mitate-no-sumai",
-    "la-erosion-como-forma"
+    "la-erosion-como-forma",
+    "casa-san-pedro",
+    "casa-el-boldo"
   ],
   "selections": {
     "chiloe": [
