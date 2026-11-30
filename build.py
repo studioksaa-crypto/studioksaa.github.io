@@ -122,7 +122,7 @@ def project(i, slug):
     imgs = p["images"]
     N = len(imgs)
     facts = [("Ubicación", p["location"]), ("Año", p["year"]), ("Superficie", p.get("area", "")),
-             ("Tipología", p["type"]), ("Estado", p["status"]), ("Colaboración", p.get("credits", ""))]
+             ("Tipología", p["type"]), ("Estado", p["status"]), ("Colaboración", p.get("credits", "")), ("Fotografía", p.get("photo", ""))]
     facts_html = "".join(f'<div class="fact"><span class="mute">{k}</span>{e(v)}</div>' for k, v in facts if v)
     lead = f'<p class="lead">{e(p["lead"])}</p>' if p.get("lead") else ""
     text = "".join(f"<p>{e(t)}</p>" for t in p["text"])
