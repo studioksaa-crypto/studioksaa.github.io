@@ -26,7 +26,7 @@
     },
     "hero": {
       "project": "casa-duhatao",
-      "image": "02.jpg"
+      "image": "06.jpg"
     },
     "portrait": {
       "project": "estudio",
@@ -102,10 +102,6 @@
         }
       ],
       "images": [
-        {
-          "src": "01.jpg",
-          "caption": "Entrada principal"
-        },
         {
           "src": "02.jpg",
           "caption": "Patio interior"
