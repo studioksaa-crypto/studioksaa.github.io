@@ -25,8 +25,8 @@
       "instagram": "studioksaa_"
     },
     "hero": {
-      "project": "casa-duhatao",
-      "image": "06.jpg"
+      "project": "quincho-polo-sur",
+      "image": "05.jpg"
     },
     "portrait": {
       "project": "estudio",
@@ -34,16 +34,16 @@
     }
   },
   "order": [
+    "quincho-polo-sur",
+    "casa-margarita",
     "casa-duhatao",
     "casa-marita",
-    "parque-cenizas",
-    "casa-margarita",
     "casa-teupa",
     "casa-il",
-    "quincho-polo-sur",
-    "hall-estudiantil-fadeu",
     "casa-el-boldo",
     "casa-san-pedro",
+    "parque-cenizas",
+    "hall-estudiantil-fadeu",
     "mitate-no-sumai",
     "la-erosion-como-forma"
   ],
@@ -68,6 +68,10 @@
       "hall-estudiantil-fadeu",
       "mitate-no-sumai",
       "la-erosion-como-forma"
+    ],
+    "construidos": [
+      "quincho-polo-sur",
+      "casa-margarita"
     ]
   },
   "projects": {
