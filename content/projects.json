@@ -378,18 +378,28 @@
         },
         {
           "src": "04.jpg"
+        },
+        {
+          "src": "05.jpg"
+        },
+        {
+          "src": "06.jpg"
+        },
+        {
+          "src": "07.jpg"
         }
       ],
       "drawings": [
         {
-          "src": "06.jpg",
+          "src": "p1.jpg",
           "caption": "Planta"
         },
         {
-          "src": "07.jpg",
+          "src": "p2.jpg",
           "caption": "Corte"
         }
-      ]
+      ],
+      "credits": "Fotografía: Ignacio Squella"
     },
     "hall-estudiantil-fadeu": {
       "title": "Hall Estudiantil FADEU",
